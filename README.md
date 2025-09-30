@@ -40,18 +40,19 @@ Your task is to containerize this existing application using Docker. You need to
 
 - To build the docker image run the command:
 
-```bash
+ build -t my-node-app .
 
 ```
 
 - To run your docker container in port 3000 run the command:
 
-```bash
+docker run -p 3000:3000 my-node-app
 
 ```
 
 ## Reflection Question
-**Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
+**Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized? 
+Docker containers are lightweight, fast, and portable. VMs are heavier but provide stronger isolation. For most modern app development (like the Node.js app), Docker allows teams to develop, test, and deploy efficiently without wasting resources on full OS instances.
 
 
 
